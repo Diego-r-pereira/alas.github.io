@@ -1,0 +1,293 @@
+#
+# Work based on https://github.com/mmistakes/minimal-mistakes/blob/master/_data/ui-text.yml
+#
+# Configuration: Add to _config.yml
+# locale: "en-US"  [YOUR PREFERRED LOCALE]
+#
+# How to use:
+# {{ site.data.ui-text[site.locale].<var_name> | default: 'text' }}
+
+# Inglés (por defecto)
+# -----------------
+en: &DEFAULT_EN
+  header:
+    title: Welcome to our Studio!
+    text: It's Nice To Meet You
+    button: Tell Me More
+    buttonlink: "#services"
+
+  services:
+    title: "Services"
+    text: "Lorem ipsum"
+    section: services
+    list:
+      - title: "E-Commerce"
+        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit."
+        icon: fas fa-shopping-cart #find more at https://fontawesome.com/icons
+      - title: "Responsive Design"
+        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit."
+        icon: fas fa-laptop
+      - title: "[Markdown](https://en.wikipedia.org/wiki/Markdown)"
+        desc: "Your description here, full **Markdown** support"
+        icon: fab fa-markdown
+
+  portfolio:
+    title: "Programas"
+    text: "Tenemos 3 programas pilares de la fundación:"
+    section: portfolio
+    closebutton: "Close Program"
+
+  timeline:
+    title: "Timeline"
+    text: "Lorem ipsum timeline"
+    section: timeline
+    # left is the default
+    #start_align: "left"
+    events:
+      - title: "Our Humble Beginnings"
+        year: "2009-2011"
+        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
+        image: assets/img/timeline/1.jpg
+        alt:
+      - title: "An Agency is Born"
+        year: "March 2011"
+        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
+        image: assets/img/timeline/2.jpg
+        alt:
+      - title: "Jekyll Theme is created"
+        year: "2019"
+        desc: "Ravi Riley converted Agency, a Bootstrap-based theme, into a Jekyll theme. The Jekyll theme can be installed as a Ruby gem, or remotely. For more information, visit the documentation."
+        image: assets/img/timeline/3.jpg
+        alt: image alt text
+      - title: "Title"
+        year: "2009-2011"
+        desc: "Your description here, **Markdown** is fully supported."
+        image: assets/img/timeline/4.jpg
+        alt:
+        # you can enforce the alignment
+        align: right
+    end: "Be Part <br> of Our <br> Story!"
+
+  about:
+    title: "About Us"
+    text: "our story"
+    body: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported."
+    section: about
+
+  clients:
+    title: "Our clients"
+    section: clients
+    max-height: 100px
+    horizontal-scrolling: "" #"yes/no"
+    list:
+      - title: "envato"
+        url: https://github.com/raviriley/agency-jekyll-theme
+        logo: assets/img/clients/envato.jpg
+      - title: "designmodo"
+        url: https://github.com/raviriley/agency-jekyll-theme
+        logo: assets/img/clients/designmodo.jpg
+      - title: "themeforest"
+        url: https://github.com/raviriley/agency-jekyll-theme
+        logo: assets/img/clients/themeforest.jpg
+      - title: "Creative Market"
+        url: https://github.com/raviriley/agency-jekyll-theme
+        logo: assets/img/clients/creative-market.jpg
+
+  team:
+    title: "OUR AMAZING TEAM"
+    text: "Lorem ipsum dolor sit amet consectetur."
+    subtext: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported.
+    section: team
+    people:
+      - name: "Kay Garland"
+        role: "Lead Designer"
+        image: assets/img/team/500x500.jpg
+        social:
+          - url: https://twitter.com
+            icon: fab fa-twitter
+          - url: https://facebook.com
+            icon: fab fa-facebook-f
+          - url: https://linkedin.com
+            icon: fab fa-linkedin-in
+      - name: "Larry Parker"
+        role: "Lead Marketer"
+        image: assets/img/team/2.jpg
+        social:
+          - url: https://twitter.com
+            icon: fab fa-twitter
+          - url: https://facebook.com
+            icon: fab fa-facebook-f
+          - url: https://linkedin.com
+            icon: fab fa-linkedin-in
+      - name: "Diana Perterson"
+        role: "Lead Developer"
+        image: assets/img/team/500x500.jpg
+        social:
+          - url: https://twitter.com
+            icon: fab fa-twitter
+          - url: https://facebook.com
+            icon: fab fa-facebook-f
+          - url: https://linkedin.com
+            icon: fab fa-linkedin-in
+
+  contact:
+    title: "Contact Us"
+    text: "Lorem ipsum or call 123456789"
+    section: contact
+    name: "Name*"
+    name-validation: "Please enter your name."
+    email: "Email*"
+    email-validation: "Please enter your email address."
+    phone: "Phone Number"
+    phone-validation: "Please enter your phone number."
+    message: "Message*"
+    message-validation: "Please enter a message."
+    subject: "Contact Form Submission"
+    submit: "Send Message"
+
+  footer:
+    legal: "Privacy Policy"
+    social:
+      - url: https://twitter.com
+        icon: "fab fa-twitter"
+      - url: https://www.facebook.com/share/qGD9muUgZKdGgbKu/?mibextid=qi2Omg
+        icon: "fab fa-facebook-f"
+      - url: https://linkedin.com
+        icon: "fab fa-linkedin-in"
+      - url: https://github.com/raviriley/agency-jekyll-theme
+        icon: "fab fa-github"
+      - url: https://instagram.com
+        icon: "fab fa-instagram"
+en-US:
+  <<: *DEFAULT_EN
+en-CA:
+  <<: *DEFAULT_EN
+en-GB:
+  <<: *DEFAULT_EN
+en-AU:
+  <<: *DEFAULT_EN
+
+# Español 
+# -------
+es: &DEFAULT_ES
+  header:
+    title: ¡Bienvenido!
+    text: '<img src="assets/img/logo trans.png" alt="Fundación Alas de Paz" style="width: 270px; height: auto;">'
+    button: Conoce más
+    buttonlink: "#informacion"
+
+  services:
+    title: "Sobre Nosotros"
+    #text: "Lorem ipsum"
+    section: informacion
+    list:
+      - title: "¿Quiénes somos?" #[Markdown](https://en.wikipedia.org/wiki/Markdown)"
+        desc: "Somos un equipo apasionado por sembrar **paz** en el corazón de niños y jóvenes. Invertimos tiempo, recursos y conocimientos para avanzar en nuestra misión."
+        icon: fas fa-map-marker
+      - title: "Misión"
+        desc: "Somos una fundación cristiana que promueve el desarrollo integral de niños y jóvenes vulnerables formando líderes preparados para toda buena obra que impacten en su comunidad."
+        icon: fas fa-child #find more at https://fontawesome.com/icons
+      - title: "Visión"
+        desc: "Al 2030 ser una fundación sostenible y reconocida en la comunidad por la formación de líderes íntegros y preparados."
+        icon: fas fa-users
+        
+  portfolio:
+    title: "Programas"
+    text: "Tenemos 2 programas pilares de la fundación:"
+    section: portafolio
+    closebutton: "Cerrar Programa"
+
+  timeline:
+    title: "Nuestra Historia"
+    text: "Empezamos con la mirada clara en sembrar paz en la vida de niños."
+    section: historia
+    # left is the default
+    #start_align: "left"
+    events:
+      - title: "Nuestro Comienzo"
+        year: "2004-2006"
+        desc: "En el 2004 se fundó la iglesia Evangélica Jesús es el camino. En 2006 inició el primer Centro de Desarrollo Integral (CDI) en la zona de la Tamborada de la ciudad de Cochabamba en colaboración de Compassion Internacional."
+        image: assets/img/timeline/edificioIglesia.jpeg
+        alt: Nuestro Comienzo
+      - title: "Inicio de la Fundación Alas de Paz"
+        year: "2016-2018"
+        desc: "La Fundación Alas de Paz (FAP) fue constituida en Cochabamba, Bolivia, el 26 de octubre de 2016 con Personería Jurídica RS 148619. Es una organización privada sin fines de lucro que busca promover el desarrollo integral en poblaciones vulnerables mediante la ejecución de proyectos en áreas educativas, alimentarias y sociales. Inició actividades el 7 de enero de 2018."
+        image: assets/img/timeline/inicio2.jpeg
+        alt: Inicio de la Fundación Alas de Paz
+      - title: "Crecimiento y Servicio"
+        year: "2019 a la fecha"
+        desc: "En 2019 nació el segundo proyecto en la zona de Azirumarca. Actualmente la Fundación desarrolla el servicio a niños, adolescentes y jóvenes y se abre a buscar apoyo financiero nacional e internacional para desarrollar programas y proyectos que ha emprendido."
+        image: assets/img/timeline/servicio2.jpeg
+        alt: Crecimiento y Servicio
+        # you can enforce the alignment
+        # align: right
+    end: "¡Se parte <br> de Nuestra <br> Historia!"
+
+  #clients:
+  #  title: "Nuestros aliados"
+  #  section: clientes
+  #  max-height: 100px
+  #  horizontal-scrolling: "" #"yes/no"
+  #  list:
+  #    - title: "Compassion"
+  #      url: https://www.compassion.com
+  #      logo: assets/img/clients/Compassion_Logo.png
+
+  team:
+    title: "NUESTRO INCREÍBLE EQUIPO"
+    text: "El Directorio y el Personal de la Fundación trabajan arduamente para sembra paz en los niños y jóvenes."
+    subtext: Comprometidos para sembrar paz y desarrollar generaciones integras para el progreso de Bolivia.
+    section: equipo
+    people:
+      - name: "Celso Marca"
+        role: "Presidente del Directorio"
+        image: assets/img/team/CelsoMarca.jpeg
+      - name: "Modesta Veliz"
+        role: "Vicepresidente del Directorio"
+        image: assets/img/team/ModestaVeliz.jpeg
+      - name: "Maximo Calle"
+        role: "Tesorero del Directorio"
+        image: assets/img/team/Max.jpeg
+      - name: "María"
+        role: "Vocal del Directorio"
+        image: assets/img/team/Maria.jpeg            
+      - name: "Personal de la Fundación"
+        role: "Director, Responsable de Patrocinio y Tutores"
+        image: assets/img/team/Equipo_Alas_de_Paz.JPG
+  about:
+    title: "Únete"
+    text: "Con tus alas, ellos podrán volar más alto. ❤💛💚 Dona esperanza, dona Paz:"
+    body: '<img src="assets/img/imageqr.png" alt="Fundación Alas de Paz" style="width: 270px; height: auto;">'
+    section: unete
+  contact:
+    title: "Contáctenos"
+    text: "[Contactándonos al whatsapp +59168583327 para apoyar.](https://wa.me/+59168583327)"
+    section: contacto
+    name: "Nombre*"
+    name-validation: "Por favor ingrese su nombre."
+    email: "Correo Electrónico*"
+    email-validation: "Por favor ingrese su correo electrónico."
+    phone: "Número Telefónico*"
+    phone-validation: "Por favor ingrese su número telefónico."
+    message: "Mensaje*"
+    message-validation: "Por favor escriba un mensaje."
+    subject: "Envío del formulario de contacto"
+    submit: "Enviar Mensaje"
+
+  footer:
+    # legal: "Política de Privacidad"
+    social:
+      - url: https://wa.me/+59168583327
+        icon: "fab fa-whatsapp"
+      - url: https://www.facebook.com/share/qGD9muUgZKdGgbKu/?mibextid=qi2Omg
+        icon: "fab fa-facebook-f"
+      - url: https://www.instagram.com/fundacion_alas_de_paz
+        icon: "fab fa-instagram"
+      - url: https://www.tiktok.com/@alas.de.paz0
+        icon: "fab fa-tikTok"
+es-ES:
+  <<: *DEFAULT_ES
+es-CO:
+  <<: *DEFAULT_ES
+es-BO:
+  <<: *DEFAULT_ES 

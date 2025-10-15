@@ -1,0 +1,8 @@
+#Color Customization
+highlight: "#1a8ac1"
+#white: "#FF0000"
+#black: "#000"
+
+#Image Customization
+header-image: "../img/portada_0.png"
+contact-image: "../img/map-image.png"
